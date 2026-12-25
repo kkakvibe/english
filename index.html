@@ -563,6 +563,18 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 .exs{display:flex;align-items:center;gap:calc(12*var(--px));background:#fff;border:2.5px solid #BFDDE3;border-radius:calc(18*var(--px));padding:calc(8*var(--px)) calc(14*var(--px));text-align:left;color:var(--ink);max-width:100%;min-width:0}.exs .pic{width:calc(52*var(--px))!important;height:calc(52*var(--px))!important;flex:none}.exs span{min-width:0}.exs b{display:block;font-size:calc(23*var(--px));line-height:1.3}.exs b i{font-style:normal;color:#C62828;text-decoration:underline;text-underline-offset:4px}.exs small{display:block;font-size:calc(15*var(--px))}.exs svg{flex:none;color:var(--a)}
 .memb{grid-column:1/-1;display:flex;align-items:center;gap:calc(12*var(--px));background:#FFF6DA;border:2.5px solid #EBCB6A;border-radius:calc(18*var(--px));padding:calc(7*var(--px)) calc(16*var(--px));font-size:calc(19*var(--px));font-weight:700;color:#5A4300;text-align:left}.memb svg{font-size:calc(26*var(--px));flex:none}.memb em{margin-left:auto;font-style:normal;font-weight:800;background:var(--sel);color:#30250e;border-radius:99px;padding:calc(7*var(--px)) calc(20*var(--px));font-size:calc(17*var(--px))}.e.a.due{grid-template-rows:auto minmax(0,1fr)}
 @media(max-width:699px){.side .next{white-space:nowrap;font-size:calc(17*var(--px));padding:0 calc(12*var(--px))}}
+/* 읽고 쓰기 (한글이랑 놀자와 같은 모양) */
+.hub{display:grid!important;grid-template-columns:1.25fr 1fr 1fr;gap:calc(14*var(--px))!important}.hub .pan{align-items:stretch;justify-content:flex-start;gap:calc(12*var(--px));padding:calc(16*var(--px))}.hub h2{margin:0;text-align:left;font-size:calc(25*var(--px));color:var(--acc)}.hbw,.hbr{flex:1;display:grid;gap:calc(12*var(--px));grid-auto-rows:1fr}.hbw{grid-template-columns:1fr}.hub button{display:flex;align-items:center;gap:calc(14*var(--px));padding:calc(10*var(--px)) calc(16*var(--px));border:2.5px solid #BFDDE3;border-radius:calc(20*var(--px));background:#F9FDFE;color:#17343B;text-align:left;min-width:0}.hub .wide{background:#E3F2F5;border-color:var(--acc)}.hub .due{border-color:#E0A100;background:#FFF7DC}.hub .ic{flex:none;width:calc(58*var(--px));height:calc(58*var(--px));font-size:calc(27*var(--px));border-radius:calc(18*var(--px))}.hub strong{display:block;font-size:calc(24*var(--px));line-height:1.2;word-break:keep-all}.hub small{font-size:max(14px,calc(17*var(--px)));word-break:keep-all}
+@media(max-width:699px),(orientation:portrait){.hub{display:flex!important;flex-direction:column}.hub .pan{flex:2}.hub .pan+.pan{flex:1.15}.hbr,.hbw{grid-template-columns:1fr 1fr}.hub .wide{grid-column:1/-1}}
+@media(max-width:699px){.hub .pan{padding:10px 12px;gap:6px}.hub h2{font-size:19px}.hub{gap:8px!important}.hbw,.hbr{gap:7px}.hub button{padding:calc(8*var(--px)) calc(10*var(--px));gap:8px}.hub .ic{width:38px;height:38px;font-size:19px;border-radius:12px}.hub strong{font-size:calc(18.5*var(--px))}.hub small{font-size:13px}}
+@media(orientation:landscape) and (max-height:560px){.hub .pan{padding:6px 10px;gap:4px}.hub h2{font-size:17px}.hbw,.hbr{gap:6px}.hub button{padding:3px 10px;border-radius:12px}.hub .ic{width:30px;height:30px;font-size:16px;border-radius:10px}.hub strong{font-size:16px}.hub small{font-size:12px}}
+.mor .ic{flex:none;width:calc(46*var(--px));height:calc(46*var(--px));font-size:calc(23*var(--px));border-radius:calc(14*var(--px))}.mor .y{background:#FFF6DA;border-color:#EBCB6A}.mor .off{opacity:.6}.stg .two2r small{display:block!important;font-size:calc(14*var(--px));line-height:1.25}@media(max-width:699px){.two2r .ic{width:36px;height:36px;font-size:18px}.stg .two2r small{font-size:12.5px}}@media(orientation:landscape) and (max-height:560px){.stg .two2r small{display:none!important}.two2r .ic{width:30px;height:30px;font-size:16px}}
+.ntc{justify-content:center}.ntk{width:100%;max-height:calc(210*var(--px));object-fit:contain;background:#fff;border:2px dashed #BFDDE3;border-radius:calc(16*var(--px))}.nts{font-size:calc(26*var(--px))}.nts u{border-bottom:3px solid #C62828;text-decoration:none}.nts i{font-style:normal;color:#C62828}.ntb{display:grid;grid-template-columns:1fr 1fr;gap:calc(12*var(--px))}.next.line{background:#fff;color:var(--acc);border:2.5px solid var(--acc)}
+.wnt{display:grid;grid-template-columns:1.5fr 1fr;gap:calc(14*var(--px));align-items:stretch}.wns{display:flex;gap:calc(10*var(--px))}.wns span{flex:1;background:#E3F2F5;border-radius:calc(16*var(--px));padding:calc(8*var(--px));font-weight:700;font-size:calc(16*var(--px));text-align:center}.wns u{display:block;text-decoration:none;font-size:calc(30*var(--px));font-weight:900;color:var(--acc);line-height:1.2}.next:disabled{opacity:.5}
+.wnl,.asl{display:grid;grid-template-columns:repeat(auto-fill,minmax(calc(270*var(--px)),1fr));gap:calc(10*var(--px))}.wnl>div,.asl button{display:flex;align-items:center;gap:calc(11*var(--px));background:#fff;border:2.5px solid #C5DEE3;border-radius:calc(18*var(--px));padding:calc(8*var(--px)) calc(12*var(--px));text-align:left;min-height:calc(68*var(--px));color:var(--ink)}.wnl .due{background:#FFF6DA;border-color:#EBCB6A}.wnl .pic,.asl .pic{width:calc(50*var(--px))!important;height:calc(50*var(--px))!important;flex:none}.wnl span,.asl span{flex:1;min-width:0}.wnl b,.asl b{display:block;font-size:calc(24*var(--px));line-height:1.2}.wnl small,.asl small{font-size:calc(15*var(--px))}.wnl em{display:flex;gap:4px}.wnl em i{width:calc(14*var(--px));height:calc(14*var(--px));border-radius:4px;border:2px solid #9BC0C8}.wnl em i.on{background:var(--a);border-color:var(--a)}.wnl button{width:40px;height:40px;font-size:22px;color:#6B7F85}
+.asf{flex:none!important}.asf>div{display:flex;gap:calc(10*var(--px));width:min(100%,calc(620*var(--px)))}.asf .tin{flex:1;min-width:0;font-size:calc(24*var(--px))}.asf .next{padding:0 calc(28*var(--px));white-space:nowrap}.asn{margin:0;background:#FFF6DA;border-radius:16px;padding:14px 18px;font-weight:700;font-size:calc(18*var(--px))}
+@media(max-width:699px){.wnt{grid-template-columns:1fr}.wnl,.asl{grid-template-columns:1fr 1fr}.wnl{grid-template-columns:1fr}.asl button{padding:6px 8px;gap:7px}.asl .pic{width:36px!important;height:36px!important}.asl b{font-size:18px;overflow-wrap:anywhere}.asl small{font-size:13px}}
+.two2r small,.two2r strong{word-break:keep-all}.ntb .next{white-space:nowrap;padding-inline:6px}@media(max-width:699px){.ntb .next{font-size:calc(18*var(--px))}}@media(orientation:landscape) and (max-height:560px){.two:has(.wrt) .side{display:grid;grid-template-columns:1fr 1fr;align-content:center;gap:6px}.two:has(.wrt) .side>*{width:100%;padding-inline:4px}.two:has(.wrt) .side .ko,.two:has(.wrt) .side .next{grid-column:1/-1;text-align:center}.two:has(.wrt){grid-template-columns:1.9fr 1fr}.wrt canvas{min-height:100px}.ntc{flex-flow:row wrap;gap:4px 14px}.ntc small,.ntc .nts{display:none}.ntk{width:auto;flex:1;min-width:0;max-height:90px}}@media(max-width:480px) and (max-height:700px){.ntk{max-height:96px}}
 </style>
 </head>
 <body>
@@ -570,7 +582,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.25.13.32';
+const VERSION = 'v26.12.25.13.51';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -627,8 +639,8 @@ let R = store.get('root', { profiles: [], current: null });
 let G = Object.assign({ sound: true, voice: true, vhigh: true, vname: '', taps: true, celebrate: true, intro: true, lessMotion: false, orient: 'auto', odd: [] }, store.get('global', {}));
 const reduced = () => G.lessMotion || matchMedia('(prefers-reduced-motion: reduce)').matches;
 // 배지용 누적 수. run은 틀리지 않고 이어서 푼 수, r 판 수, pf 다 맞힌 판, k 놀이별 판 수, st·w 단계·단어장 [판, 다 맞힌 판], re 다시 풀어 맞힌 수
-const newCnt = () => ({ days: 0, run: 0, best: 0, r: 0, pf: 0, k: {}, st: {}, w: [0, 0], re: 0, clean: 0, card: 0 });
-const newProfileData = () => ({ album: { unread: [], wear: '', outfit: 0, met: [], gear: 0 }, cnt: newCnt(), wd: {}, retry: [], st: 1, gk: '', book: { round: 0, got: [] }, bk: {}, sw: {}, ex: {}, mem: null, badges: {}, solvedTotal: 0, soloTotal: 0, log: {},
+const newCnt = () => ({ days: 0, run: 0, best: 0, r: 0, pf: 0, k: {}, st: {}, w: [0, 0], re: 0, clean: 0, card: 0, note: 0, wnD: 0, ask: 0, memD: 0 });
+const newProfileData = () => ({ album: { unread: [], wear: '', outfit: 0, met: [], gear: 0 }, cnt: newCnt(), wd: {}, retry: [], st: 1, gk: '', book: { round: 0, got: [] }, bk: {}, sw: {}, ex: {}, mem: null, wn: [], ask: [], badges: {}, solvedTotal: 0, soloTotal: 0, log: {},
   tlOn: true, tlMin: 30, tlMode: 'rest', tlRun: null, wallet: 0, starsTotal: 0, stamps: [], titleMax: 0, pace: 'normal', rate: 20, daily: { d: '', stars: 0, done: [] } });
 const loadP = id => { const d = store.get('p.' + id, {}), n = newProfileData(), p = Object.assign(n, d); p.cnt = Object.assign(newCnt(), d.cnt); p.album = Object.assign(newProfileData().album, d.album); return p; };
 let P = null; // 아래 준비가 다 끝나면(start) 읽음
@@ -822,12 +834,15 @@ const SWAPS = [
   ["Can I have some ___?",[["water","물 좀 주시겠어요?",[3,2,3,3,6]],["milk","우유 좀 주시겠어요?",[3,2,3,3,5]],["bread","빵 좀 주시겠어요?",[3,2,3,3,5]],["juice","주스 좀 주시겠어요?",[3,2,3,3,6]],["cake","케이크 좀 주시겠어요?",[3,2,3,3,5]],["soup","수프 좀 주시겠어요?",[3,2,3,3,5]]]]];
 const G_ICON = {
   find: 'M4 9.5v5h3.5L12 19V5L7.5 9.500zM16 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11', make: 'M3.500 8h7v8h-7zM13.500 8h7v8h-7zM10.500 12h3', pick: 'M3.500 5h17v14h-17zM3.500 16l5-5 4 4 3-3 5 4.500',
+  note: 'M4 4h16v16H4zM8 15l1-3.500L14.500 6l2.500 2.500L11.500 14zM8 17.500h8', ask: 'M4 5h16v11H11l-4 4v-4H4zM10 9a2 2 0 1 1 2.600 1.900c-.4.200-.6.500-.6 1M12 13.700v.1', book: 'M12 6C9.500 4 6 4 3 4.500V19c3-.5 6.500-.5 9 1.500 2.500-2 6-2 9-1.500V4.500C18 4 14.500 4 12 6zM12 6v14.500', gp: 'M5 3h14v18H5zM8.500 8h7M8.500 12h7M8.500 16h4',
   write: 'M4 20l4-1L19.500 7.500l-3-3L5 16zM14 6.500l3 3', say: 'M12 4a2.600 2.600 0 0 0-2.600 2.600v4.800a2.600 2.600 0 0 0 5.200 0V6.600A2.600 2.600 0 0 0 12 4zM6 11.500a6 6 0 0 0 12 0M12 17.500V21', re: 'M5 4h12l2 2v14H5zM8.500 9h7M8.500 13h7M8.500 17h4', mix: 'M4 7h3l9 10h4M4 17h3l3-3.300M13 10l3-3h4M17.500 4.500L20 7l-2.500 2.500M17.500 14.500L20 17l-2.500 2.500',
 };
 const ico = d => `<svg class="ei" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
 const PLAYI = '<svg class="ei" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.500v15L19 12z"/></svg>';
-const GNAME = { mix: '섞어서 하기', find: '소리 찾기', make: '단어 만들기', pick: '읽고 고르기', write: '따라 쓰기', say: '따라 말하기', re: '다시 풀기', mem: '다시 만나기', book: '이야기책', swap: '문장 바꿔 말하기', exam: '급수 시험' };
-const atHome = k => k === 're' || k === 'mem'; // 첫 화면에서 들어가는 놀이
+const GNAME = { mix: '섞어서 하기', find: '소리 찾기', make: '단어 만들기', pick: '읽고 고르기', write: '따라 쓰기', note: '듣고 쓰기', wn: '틀린 것 다시 쓰기', ask: '영어로 어떻게 써요?', say: '따라 말하기', re: '다시 풀기', mem: '다시 만나기', book: '이야기책', swap: '문장 바꿔 말하기', exam: '급수 시험' };
+const atHome = k => ['re', 'mem', 'wn', 'ask'].includes(k); // 단계나 단어장에 들지 않는 놀이
+// 놀이를 마치면 돌아갈 곳 [화면, 이름]
+const backOf = g => ({ re: ['pick', '영어 놀이'], mem: ['pick', '영어 놀이'], note: ['words', '읽고 쓰기'], wn: ['wn', '틀린 것'], ask: ['ask', '말 찾기'], book: ['shelf', '책장'], swap: ['swaps', '문장 고르기'] })[g.k] || (g.st ? ['stage', '놀이 고르기'] : ['wbook', '단어장']);
 const gName = (k, st) => k !== 'make' ? GNAME[k] : st === 1 ? '짝 찾기' : st === 6 ? '문장 만들기' : GNAME[k];
 // 단계마다 같은 놀이도 하는 일이 달라요: [카드 설명, 문제 화면 안내]
 const GSAY = {
@@ -835,6 +850,7 @@ const GSAY = {
   make: [null, ['큰 글자와 작은 글자 짝', '작은 글자는 어느 것일까요?'], ...range(3, () => ['글자를 붙여 읽기', '글자를 차례로 눌러 단어를 만들어요']), ['글자를 붙여 쓰기', '잘 듣고 글자를 차례로 눌러요'], ['단어로 문장 만들기', '잘 듣고 단어를 차례로 눌러요']],
   pick: [null, ['글자 보고 그림 찾기', '이 글자 소리가 들어 있는 그림은 어느 것일까요?'], ...range(3, () => ['단어 읽고 그림 찾기', '읽어 보고 맞는 그림을 골라요']), ['단어 읽고 소리 찾기', '읽어 보고 맞는 소리를 골라요'], ['문장 읽고 그림 찾기', '읽어 보고 맞는 그림을 골라요']],
   write: [null, ['큰 글자, 작은 글자', '흐린 글자를 따라 써요'], ...range(4, () => ['단어 따라 쓰기', '흐린 글자를 따라 써요']), ['문장 속 단어 쓰기', '흐린 글자를 따라 써요']],
+  note: [null, ...range(6, () => ['듣고 안 보고 쓰기', '잘 듣고 네 줄 칸에 써요'])],
   say: [null, ...range(6, () => ['듣고 내 목소리 비교', '듣고 똑같이 말해 봐요'])],
 };
 const isL = id => id[0] === '@', isS = id => id[0] === '#', isB = id => id[0] === '%'; // %b1.2는 1번 책 2쪽, %x1.2는 1번 틀 2번 문장
@@ -888,11 +904,19 @@ const lvl = id => P.wd[id] || 0;
 const MEM_GAP = [1, 3, 7], dayN = () => Math.floor(+new Date(new Date().setHours(12, 0, 0, 0)) / 864e5);
 const memOf = () => P.mem ||= Object.fromEntries(Object.keys(P.wd).filter(id => lvl(id) >= 2).map((id, i) => [id, { n: 0, d: dayN() + 1 + Math.floor(i / 5) }])); // 전에 익힌 것은 하루에 다섯 개씩
 const memDue = () => Object.entries(memOf()).filter(([, m]) => m.n < 3 && m.d <= dayN()).map(([id]) => id);
+// 틀린 것 다시 쓰기: P.wn = [{ t 단어, c 맞게 쓴 번, due 다시 쓸 날 }]. 하루, 사흘 간격으로 세 번 맞게 쓰면 졸업해요. 글자와 문장은 모으지 않아요
+const WN_DAY = [1, 3], WN_MAX = 200, wnDue = () => P.wn.filter(x => x.due <= dayN()).sort((a, b) => a.due - b.due || a.c - b.c);
+const wnWhen = x => { const n = x.due - dayN(); return n <= 0 ? '오늘' : n === 1 ? '내일' : `${n}일 뒤`; };
+function wnMark(t, solo, wrote) {
+  const x = P.wn.find(x => x.t === t), due = dayN() + (wrote ? 1 : 0);
+  if (!solo) { if (x) { x.c = 0; x.due = wrote ? due : Math.min(x.due, due); } else if (P.wn.length < WN_MAX) P.wn.push({ t, c: 0, due }); }
+  else if (wrote && x && x.due <= dayN()) { if (++x.c > WN_DAY.length) { P.wn = P.wn.filter(y => y !== x); P.cnt.wnD++; } else x.due = dayN() + WN_DAY[x.c - 1]; }
+}
 function memMark(id, solo) {
   const M = memOf(), m = M[id];
   if (!m) { if (lvl(id) >= 2) M[id] = { n: 0, d: dayN() + MEM_GAP[0] }; }
   else if (!solo) M[id] = { n: 0, d: dayN() + MEM_GAP[0] };
-  else if (m.n < 3 && m.d <= dayN()) { m.n++; m.d = dayN() + (MEM_GAP[m.n] || 0); }
+  else if (m.n < 3 && m.d <= dayN()) { m.n++; m.d = dayN() + (MEM_GAP[m.n] || 0); if (m.n > 2) P.cnt.memD++; }
 }
 // 덜 익힌 것부터, 처음 보는 것은 차례대로 조금씩
 function chooseIds(ids, n) {
@@ -923,7 +947,7 @@ function newQ(g, id, pool) {
       const more = isS(id) ? [] : mix(segs(id) && st === 3 ? ['sh', 'ch', 'th', 'ck', 'ee', 'oo', 'ai', 'oa', 'ar', 'or', ...'aiutnps'] : [...'aeiou', ...'tnpsmdbg']).filter(x => !parts.includes(x)).slice(0, Math.max(0, Math.min(3, 8 - parts.length)) - (lvl(id) ? 0 : 1));
       q.tiles = mix([...parts, ...more]); if (isS(id) && q.tiles.length > 1 && q.tiles.join(' ') === t) q.tiles.reverse(); q.used = [];
     }
-  } else if (g === 'write') q.word = isL(id) ? t.toUpperCase() + t : isS(id) ? picOf(id) : t;
+  } else if (g === 'write' || g === 'note') q.word = isL(id) ? t.toUpperCase() + t : isS(id) ? picOf(id) : t;
   return q;
 }
 const ROUND = 5, EXAM = 20, PASS = 16; // 급수 시험은 20문제 가운데 16개
@@ -931,6 +955,8 @@ let GR = null; // 하고 있는 판 { st 단계(0은 단어장), k 놀이, qs �
 function startRound(st, k, theme) {
   const pool = st ? STAGES[st].ids : theme == null ? WALL[wlv()] : WLV[wlv()][theme][1]; let qs;
   if (k === 're') { qs = P.retry.slice(0, ROUND).map(x => newQ(x.g, x.id, poolOf(x.id))); if (!qs.length) { toast('다시 풀 문제가 없어요. 틀린 문제가 여기에 모여요!'); return; } st = 0; }
+  else if (k === 'wn') { qs = wnDue().slice(0, ROUND).map(x => newQ('note', x.t, poolOf(x.t))); if (!qs.length) { toast('오늘 쓸 것은 다 썼어요. 내일 또 만나요!'); return; } st = 0; }
+  else if (k === 'ask') qs = ['write', 'note'].map(g => newQ(g, ASQ.id, poolOf(ASQ.id)));
   else if (k === 'mem') { qs = mix(memDue()).slice(0, ROUND).map((id, i) => newQ(isL(id) || i % 2 ? 'find' : 'pick', id, poolOf(id))); if (!qs.length) { toast('오늘 다시 만날 것을 다 했어요'); go('pick'); return; } st = 0; }
   else if (k === 'exam') qs = mix(pool).slice(0, EXAM).map((id, i) => ({ g: i % 5 < 3 ? 'pick' : 'hear', id, st: 0, miss: 0, out: [], done: false, ans: id, opts: picOpts(id, 3), sel: -1 }));
   else {
@@ -943,7 +969,7 @@ const poolOf = id => { const s = stOf(id); return s > 0 ? STAGES[s].ids : W3.inc
 const qNow = () => GR.qs[GR.i];
 const askText = q => q.g === 'hear' ? '잘 듣고 맞는 그림을 골라요' : q.g === 'pick' && q.id === '@x' ? '끝에 이 글자 소리가 나는 그림은 어느 것일까요?' : GSAY[q.g][Math.max(q.st, 1) === 1 && !isL(q.id) ? 2 : q.st][1];
 // 읽는 문제는 답이 되는 소리를 먼저 들려주지 않아요
-const heard = q => ['find', 'hear', 'say', 'write'].includes(q.g) || q.g === 'make' && !q.pair;
+const heard = q => ['find', 'hear', 'say', 'write', 'note'].includes(q.g) || q.g === 'make' && !q.pair;
 const told = new Set(); // 이번에 말로 알려 준 놀이
 function askQ() {
   const q = qNow(), k = q.g + q.st, now = GR, i = GR.i, play = () => { if (GR === now && GR.i === i && view === 'game' && heard(q)) sayId(q.id); };
@@ -957,7 +983,7 @@ const eTop = (back, act, title, right = '', d = '') => `<div class="tp"><button 
 function vGame() {
   const q = qNow(), title = GR.k === 'exam' ? `${GR.lv + 1}급 시험` : atHome(GR.k) ? GNAME[GR.k] : GR.st ? gName(q.g, q.st) : '단어 놀이';
   const dots = GR.k === 'exam' ? `<b class="exn">${GR.i + 1} / ${EXAM}</b>` : `<span class="dt" role="img" aria-label="${GR.qs.length}문제 가운데 ${GR.i + 1}번째">${GR.qs.map((x, i) => `<i class="${i === GR.i ? 'now' : x.done ? x.miss ? 'okm' : 'ok' : ''}"></i>`).join('')}</span>`;
-  return `${header()}<div class="scroll en0"><div class="e g">${eTop(GR.st ? '놀이 고르기' : atHome(GR.k) ? '영어 놀이' : '단어장', 'g-out', title, dots)}<div class="two" id="gq">${gBody(q)}</div></div></div>${tabs()}`;
+  return `${header()}<div class="scroll en0"><div class="e g">${eTop(backOf(GR)[1], 'g-out', title, dots)}<div class="two" id="gq">${gBody(q)}</div></div></div>${tabs()}`;
 }
 function optHTML(q, i) {
   const o = q.opts[i], cls = q.out.includes(i) ? 'out' : q.done && o === q.ans && GR.k !== 'exam' ? 'ok' : q.sel === i ? 'sel' : '';
@@ -980,11 +1006,14 @@ function gBody(q) {
   if (q.pair) return left(`${ask}<b class="en ltr">${txt(q.id).toUpperCase()}</b>${LIS('글자 소리', 'g-hear')}`) + right(opts);
   if (q.g === 'make') return left(`${ask}${w && !q.done ? pic(w, 'bigp') : ''}${q.done ? '' : `<span class="row">${LIS(isS(q.id) ? '문장 듣기' : '듣기', 'g-hear')}${segs(q.id) ? '<button class="wh" data-act="g-slow">한 소리씩</button>' : ''}</span>`}`)
     + right(`<div class="mk"><div class="bx${isS(q.id) ? ' st' : ''}">${q.parts.map((p, i) => i < q.got ? `<span class="en f${VOW.test(p) && !isS(q.id) ? ' v' : ''}">${esc(p)}</span>` : `<span class="en${i === q.got ? ' now' : ''}">${isS(q.id) ? '&nbsp;' : ''}</span>`).join('')}</div>${q.done ? '' : `<div class="til${isS(q.id) ? ' st' : ''}">${q.tiles.map((t, i) => `<button class="en${VOW.test(t) && !isS(q.id) ? ' v' : ''}${q.used.includes(i) ? ' use' : ''}${q.hint && !q.used.includes(i) && t === q.parts[q.got] ? ' glow' : ''}" data-act="g-tile" data-i="${i}" ${q.used.includes(i) ? 'disabled' : ''}>${esc(t)}</button>`).join('')}</div>`}</div>`);
+  if (q.g === 'note' && q.show) return `<div class="pan ntc"><small>바른 글자</small><b class="en wd${q.word.length > 6 ? ' sm' : ''}">${wordHTML(q.word)}</b>${isS(q.id) ? `<b class="en nts">${noteS(q)}</b>` : ''}<small>내가 쓴 글씨</small><img class="ntk" src="${q.shot}" alt="내가 쓴 글씨"></div><div class="rgt"><div class="pan"><b class="ask2">바른 글자와 똑같나요?</b><span class="ko">${esc(ko(q.id))}</span><small>글자를 하나씩 비교해 봐요</small>${LIS('다시 듣기', 'g-hear')}</div><div class="ntb"><button class="next line" data-act="n-re">조금 달라요</button><button class="next" data-act="n-ok">똑같이 썼어요</button></div></div>`;
+  if (q.g === 'note') return `<div class="pan wrt">${ask}${isS(q.id) ? `<b class="en nts">${noteS(q, 1)}</b>` : ''}<canvas id="cv" aria-label="듣고 쓰는 칸"></canvas><small id="wmsg">큰 글자와 작은 글자 줄을 잘 봐요</small></div><div class="rgt side">${w ? pic(w, 'bigp') : ''}<span class="ko">${esc(ko(q.id))}</span>${LIS('듣기', 'g-hear')}${segs(q.id) ? '<button class="wh" data-act="g-slow">한 소리씩</button>' : ''}<button class="wh" data-act="w-clear">지우기</button><button class="next" data-act="n-show">다 썼어요</button></div>`;
   if (q.g === 'write') return `<div class="pan wrt">${ask}<canvas id="cv" aria-label="${esc(q.word)} 따라 쓰는 칸"></canvas><small id="wmsg">${q.done ? '참 잘 썼어요!' : '손가락이나 펜으로 흐린 글자 위에 써요'}</small></div><div class="rgt side">${w ? pic(w, 'bigp') : exHTML(q.id)}<span class="ko">${esc(ko(q.id))}</span>${LIS('듣기', 'g-hear')}${q.done ? nextBtn(q) : '<button class="wh" data-act="w-clear">지우기</button><button class="next" data-act="w-ok">다 썼어요</button>'}</div>`;
   return `<div class="pan">${w ? pic(w, 'bigp') : exHTML(q.id)}${readHTML(q.id)}<span class="ko">${esc(ko(q.id))}</span></div><div class="esay"><div class="ln">${LIS('본보기', 'g-hear')}<canvas class="wv" id="wv0"></canvas></div><div class="ln"><button class="lis me" data-act="s-mine" ${SAY.buf ? '' : 'disabled'}>${PLAYI} 내 소리</button><canvas class="wv" id="wv1"></canvas></div><button class="rec${SAY.on ? ' on' : ''}" data-act="s-rec">${ico(G_ICON.say)} <span>${SAY.on ? '다 말했어요' : SAY.buf ? '다시 말하기' : '말하기'}</span></button><small id="smsg">${SAY.msg || '점수는 없어요. 두 소리를 번갈아 듣고 비슷해지게 해 봐요.'}</small><button class="next${SAY.buf ? '' : ' line'}" data-act="g-next">${GR.i + 1 < GR.qs.length ? '다음' : '결과 보기'} ${ico('M5 12h13M13 6l6 6-6 6')}</button></div>`;
 }
+const noteS = (q, hide) => esc(txt(q.id)).replace(new RegExp(`\\b${q.word}\\b`, 'i'), m => hide ? `<u>${'　'.repeat(2)}</u>` : `<i>${m}</i>`); // 문장에서 쓸 단어 자리
 function drawG() { const el = document.getElementById('gq'); if (!el || !GR) return; el.innerHTML = gBody(qNow()); afterG(); }
-function afterG() { const q = GR && qNow(); if (!q) return; if (q.g === 'write') wInit(q); if (q.g === 'say') { enLoad(urlOf(q.id)).then(b => wave('wv0', b, '#0B7285')).catch(() => {}); wave('wv1', SAY.buf, '#A8620A'); } }
+function afterG() { const q = GR && qNow(); if (!q) return; if (q.g === 'write' || q.g === 'note' && !q.show) wInit(q); if (q.g === 'say') { enLoad(urlOf(q.id)).then(b => wave('wv0', b, '#0B7285')).catch(() => {}); wave('wv1', SAY.buf, '#A8620A'); } }
 // 한 문제를 마침. 처음에 맞혔는지로 익힌 정도를 바꿈
 function qDone(q) {
   if (q.done) return; q.done = true;
@@ -993,10 +1022,13 @@ function qDone(q) {
   C.run = solo ? C.run + 1 : 0; C.best = Math.max(C.best, C.run);
   const add = (o, k) => { o[k] = o[k] || [0, 0]; o[k][0]++; if (solo) o[k][1]++; };
   if (q.g !== 'say') { add(lg.g = lg.g || {}, q.g); if (s > 0) add(lg.lv, s); }
-  if (!['say', 'write'].includes(q.g)) {
+  if (q.g === 'note') C.note++;
+  if (q.g === 'note' || !solo && !['say', 'write'].includes(q.g) && !isL(q.id) && !isS(q.id)) wnMark(q.word || q.id, solo, q.g === 'note');
+  if (!['say', 'write'].includes(q.g) && !(q.g === 'note' && isS(q.id))) {
     memOf(); P.wd[q.id] = solo ? Math.min(3, lvl(q.id) + 1) : Math.max(0, lvl(q.id) - 1); memMark(q.id, solo);
     const j = P.retry.findIndex(x => x.id === q.id);
-    if (!solo) { const g = q.g === 'hear' ? 'find' : q.g; if (j >= 0) { P.retry[j].n++; P.retry[j].g = g; } else { P.retry.push({ id: q.id, g, n: 1 }); if (P.retry.length > 60) P.retry.shift(); } }
+    if (!solo && q.g === 'note') { /* 듣고 쓰다 틀린 것은 '틀린 것 다시 쓰기'에 모아요 */ }
+    else if (!solo) { const g = q.g === 'hear' ? 'find' : q.g; if (j >= 0) { P.retry[j].n++; P.retry[j].g = g; } else { P.retry.push({ id: q.id, g, n: 1 }); if (P.retry.length > 60) P.retry.shift(); } }
     else if (j >= 0 && GR.k === 're') { P.retry.splice(j, 1); C.re++; if (!P.retry.length && C.re >= 5) C.clean = 1; }
   }
   saveP();
@@ -1015,7 +1047,9 @@ function endRound() {
   if (g.k === 'exam') { endExam(g, C); return; }
   const label = g.st ? `${g.st}단계 ${gName(g.k, g.st)}` : atHome(g.k) ? GNAME[g.k] : '단어 놀이';
   // 따라 말하기는 듣기만 해도 끝나므로 단계마다 하루에 한 번만 별을 줘요
-  const a = award(say ? `say${g.st}` : `r${g.at}`, say ? 2 : !miss ? 3 : miss <= 2 ? 2 : 1, 0, label), newBadges = checkBadges(); saveP();
+  const pen = ['note', 'wn', 'ask'].includes(g.k); if (g.k === 'ask') { C.ask++; P.ask = [ASQ.id, ...P.ask.filter(x => x !== ASQ.id)].slice(0, 30); }
+  // 듣고 쓰기는 스스로 맞춰 보므로 맞고 틀림과 상관없이 하루에 한 번 별을 줘요
+  const a = award(say ? `say${g.st}` : pen ? g.k + g.st : `r${g.at}`, say || g.k === 'ask' ? 2 : pen ? 3 : !miss ? 3 : miss <= 2 ? 2 : 1, 0, label), newBadges = checkBadges(); saveP();
   showReward({ g, miss, before, say2: say, newBadges, ...a });
 }
 // 단계 별: 익힌 정도를 모두 더한 비율
@@ -1051,7 +1085,7 @@ async function playLine(id) {
 function lineMark(i) { app.querySelectorAll('.lnt button').forEach((b, j) => b.classList.toggle('hi', i === j)); }
 const scene = p => `<div class="scn bg-${p[2]}" aria-hidden="true"><div>${p[3].map(([w, x, y, z, m = '', dx = 0]) => `<span style="left:${x}%;bottom:${y}%;--z:${z};--dx:${dx}" class="${m.replace('*', 'c-')}"><img src="img/${w}.webp" alt="" draggable="false"></span>`).join('')}</div></div>`;
 function vShelf() {
-  return `${header()}<div class="scroll en0"><div class="e g">${eTop('영어 놀이', 'tab', '이야기책', `<small class="tr">${readBooks()} / ${BOOKS.length}권 읽었어요</small>`, 'data-v="pick"')}
+  return `${header()}<div class="scroll en0"><div class="e g">${eTop('읽고 쓰기', 'tab', '이야기책', `<small class="tr">${readBooks()} / ${BOOKS.length}권 읽었어요</small>`, 'data-v="words"')}
     <div class="shf">${BOOKS.map((b, i) => `<button data-act="read" data-i="${i}" aria-label="${esc(b[0])}, ${b[1]}${P.bk[i] ? ', 다 읽음' : ''}"><span class="cvr bg-${b[3]}">${pic(b[2])}</span><b class="en">${esc(b[0])}</b><small>${b[4] ? b[4] + '단계' : '3급'} 단어로</small>${P.bk[i] ? '<i class="rdd">다 읽음</i>' : ''}</button>`).join('')}</div></div></div>${tabs()}`;
 }
 function vBook() {
@@ -1072,7 +1106,7 @@ function endBook() {
 /* --- 문장 바꿔 말하기 --- */
 let SWP = null; // { n 틀, j 고른 단어, got 들어 본 단어, id }
 function vSwaps() {
-  return `${header()}<div class="scroll en0"><div class="e g">${eTop('영어 놀이', 'tab', '문장 바꿔 말하기', `<small class="tr">${doneSwaps()} / ${SWAPS.length}개 해 봤어요</small>`, 'data-v="pick"')}
+  return `${header()}<div class="scroll en0"><div class="e g">${eTop('읽고 쓰기', 'tab', '문장 바꿔 말하기', `<small class="tr">${doneSwaps()} / ${SWAPS.length}개 해 봤어요</small>`, 'data-v="words"')}
     <div class="swl">${SWAPS.map(([f, l], i) => `<button data-act="swap" data-i="${i}">${pic(l[0][0])}<b class="en">${f.replace('___', '<u>　</u>')}</b>${P.sw[i] ? '<i class="rdd">해 봤어요</i>' : ''}</button>`).join('')}</div></div></div>${tabs()}`;
 }
 function swBody() {
@@ -1096,25 +1130,52 @@ const turn = d => { stopEn(); lineRun++; Object.assign(BKV, { i: BKV.i + d, ko: 
 /* --- 첫 화면 --- */
 function vPick() {
   const n = P.st, S = STAGES[n], id = chooseIds(S.ids, 1)[0], w = picOf(id);
-  const due = memDue().length;
-  return `${header()}<div class="scroll en0"><div class="e a${due ? ' due' : ''}">${due ? `<button class="memb" data-act="mem-go">${ico(G_ICON.mix)}<span>오늘 다시 만날 것 <b>${due}개</b></span><em>시작</em></button>` : ''}<button class="today" data-act="play" data-k="mix"><small>이어서 하기 · ${n}단계</small>${w ? pic(w, 'bigp') : ''}<b class="en${isS(id) ? ' stc' : txt(id).length > 5 ? ' sm' : ''}">${isL(id) ? txt(id).toUpperCase() + txt(id) : wordHTML(id)}</b><span class="go">${PLAYI} 시작</span></button>
-    <div class="stg">${range(6, i => { const s = STAGES[i + 1]; return `<button class="sc${i + 1 === n ? ' on' : ''}" data-act="stage" data-n="${i + 1}"><em>${i + 1}</em><b class="en">${s.ex}</b><strong>${s.name}</strong><small>${learned(s.ids)} / ${s.ids.length}</small>${s3(stStars(i + 1))}</button>`; }).join('')}<div class="mor"><button data-act="go" data-v="shelf">${pic('book')}<span><strong>이야기책</strong><small>배운 단어로 책 읽기</small></span><b>${readBooks()} / ${BOOKS.length}</b></button><button data-act="go" data-v="swaps">${pic('pizza')}<span><strong>문장 바꾸기</strong><small class="en">I like ___.</small></span><b>${doneSwaps()} / ${SWAPS.length}</b></button></div></div></div></div>${tabs()}`;
+  const due = memDue().length, re = P.retry.length;
+  return `${header()}<div class="scroll en0"><div class="e a"><button class="today" data-act="play" data-k="mix"><small>이어서 하기 · ${n}단계</small>${w ? pic(w, 'bigp') : ''}<b class="en${isS(id) ? ' stc' : txt(id).length > 5 ? ' sm' : ''}">${isL(id) ? txt(id).toUpperCase() + txt(id) : wordHTML(id)}</b><span class="go">${PLAYI} 시작</span></button>
+    <div class="stg">${range(6, i => { const s = STAGES[i + 1]; return `<button class="sc${i + 1 === n ? ' on' : ''}" data-act="stage" data-n="${i + 1}"><em>${i + 1}</em><b class="en">${s.ex}</b><strong>${s.name}</strong><small>${learned(s.ids)} / ${s.ids.length}</small>${s3(stStars(i + 1))}</button>`; }).join('')}<div class="mor two2r"><button class="${due ? 'y' : ''}" data-act="${due ? 'mem-go' : 'mem-no'}"><i class="ic">${ico(G_ICON.mix)}</i><span><strong>다시 만나기</strong><small>${due ? `오늘 만날 것 ${due}개` : '익힌 것이 모여요'}</small></span></button><button class="${re ? '' : 'off'}" data-act="play" data-k="re" ${re ? '' : 'data-off="1"'}><i class="ic">${ico(G_ICON.re)}</i><span><strong>다시 풀기</strong><small>${re ? `틀린 것 ${re}개` : '틀리면 여기 모여요'}</small></span></button></div></div></div></div>${tabs()}`;
 }
 function vStage() {
   const n = P.st, S = STAGES[n], re = P.retry.length;
   const row = (k, d, off) => `<button data-act="play" data-k="${k}" ${off ? 'data-off="1"' : ''}><i class="ic">${ico(G_ICON[k])}</i><span><strong>${gName(k, n)}</strong><small>${d}</small></span></button>`;
   return `${header()}<div class="scroll en0"><div class="e s">${eTop('영어 놀이', 'tab', `${n}단계 · ${S.name}`, s3(stStars(n)), 'data-v="pick"')}
     <div class="two2"><div class="lead"><button class="mixb" data-act="play" data-k="mix"><b class="en">${S.ex}</b><span class="go">${PLAYI} 섞어서 하기</span></button><button class="learn" data-act="learn">${ico(NAV_ART.stamps)}<span><strong>먼저 들어 보기</strong><small>${S.unit} ${S.ids.length}개를 하나씩 넘겨 봐요</small></span></button></div>
-    <div class="pl">${['find', 'make', 'pick', 'write', 'say'].map(k => row(k, GSAY[k][n][0])).join('')}${row('re', re ? `틀린 문제 ${re}개` : '틀린 문제가 여기 모여요', !re)}</div></div>
+    <div class="pl">${['find', 'make', 'pick', 'write', ...(n > 1 ? ['note'] : []), 'say'].map(k => row(k, GSAY[k][n][0])).join('')}${row('re', re ? `틀린 문제 ${re}개` : '틀린 문제가 여기 모여요', !re)}</div></div>
     <div class="chips" aria-label="${S.name} 목록">${(n === 1 ? [...S.ids].sort() : S.ids).map(id => `<button class="en m${lvl(id)}" data-act="card" data-id="${esc(id)}">${esc(txt(id))}</button>`).join('')}</div></div></div>${tabs()}`;
 }
+/* --- 읽고 쓰기: 쓰기, 읽기, 단어로 나눠요 --- */
+function vHub() {
+  const due = wnDue().length, n = Math.max(2, P.st), it = (act, d, ic, t, u, c = '') => `<button class="${c}" data-act="${act}" ${d}><i class="ic">${ico(G_ICON[ic])}</i><span><strong>${t}</strong><small>${u}</small></span></button>`;
+  return `${header()}<div class="scroll en0"><div class="e g hub"><section class="pan"><h2>쓰기</h2><div class="hbw">${it('go', 'data-v="ask"', 'ask', '영어로 어떻게 써요?', P.ask.length ? `찾아본 말 ${P.ask.length}개` : '우리말로 찾아 따라 써요', 'wide')}${it('note', '', 'note', '듣고 쓰기', `지금 ${n}단계`)}${it('go', 'data-v="wn"', 're', '틀린 것 다시 쓰기', due ? `오늘 쓸 것 ${due}개` : P.wn.length ? `모은 것 ${P.wn.length}개` : '틀리면 여기 모여요', due ? 'due' : '')}</div></section>
+    <section class="pan"><h2>읽기</h2><div class="hbr">${it('go', 'data-v="shelf"', 'book', '이야기책', `${readBooks()} / ${BOOKS.length}권`)}${it('go', 'data-v="swaps"', 'say', '문장 바꾸기', `${doneSwaps()} / ${SWAPS.length}개`)}</div></section>
+    <section class="pan"><h2>단어</h2><div class="hbr">${it('go', 'data-v="wbook"', 'pick', '단어장', `${WALL.reduce((t, w) => t + learned(w), 0)} / ${WALL.flat().length}개`)}${it('exam', '', 'gp', '급수 시험', `${WALL.filter((_, i) => passed(i)).length} / ${WALL.length}급 합격`)}</div></section></div></div>${tabs()}`;
+}
+function vWrong() {
+  const due = wnDue(), l = [...P.wn].sort((a, b) => a.due - b.due || b.c - a.c);
+  return `${header()}<div class="scroll en0"><div class="e g">${eTop('읽고 쓰기', 'tab', '틀린 것 다시 쓰기', '', 'data-v="words"')}<div class="wnt"><div class="wns"><span><u>${due.length}</u>오늘 쓸 것</span><span><u>${l.length}</u>모은 것</span><span><u>${P.cnt.wnD}</u>졸업</span></div><button class="next" data-act="wrong" ${due.length ? '' : 'disabled'}>${PLAYI} ${due.length ? `${Math.min(ROUND, due.length)}개 듣고 쓰기` : l.length ? '내일 또 만나요' : '틀린 것이 없어요'}</button></div>
+    <small>세 번 맞게 쓰면 졸업해요. 맞게 쓰면 다음 날, 그다음에는 사흘 뒤에 다시 나와요.</small><div class="wnl">${l.map(x => `<div class="${x.due <= dayN() ? 'due' : ''}">${KO[x.t] ? pic(x.t) : ''}<span><b class="en">${esc(x.t)}</b><small>${esc(ko(x.t))} · ${wnWhen(x)}</small></span><em role="img" aria-label="세 번 가운데 ${x.c}번 맞게 썼어요">${range(3, i => `<i class="${i < x.c ? 'on' : ''}"></i>`).join('')}</em><button data-act="wn-del" data-id="${esc(x.t)}" aria-label="${esc(x.t)} 빼기">×</button></div>`).join('')}</div></div></div>${tabs()}`;
+}
+// 영어로 어떻게 써요?: 앱에 있는 단어를 우리말로 찾아요. 인터넷에 묻지 않아서 앱에 없는 말은 못 찾아요
+let ASQ = { t: '', id: '', l: [] };
+const askStem = t => t.replace(/[^가-힣]/g, '').replace(/(은|는|을|를)?영어로.*$/, '').replace(/(하다|하기|다|기)$/, '');
+function askLook(t) {
+  const q = askStem(t).replace(/^(빨간|노란|파란|하얀|까만|검은)색?$/, (m, c) => ({ 빨간: '빨강', 노란: '노랑', 파란: '파랑', 하얀: '하양', 까만: '검정', 검은: '검정' })[c]); if (!q) return [];
+  return [...Object.keys(KO), ...Object.keys(SIGHT).filter(w => !KO[w])].map(id => [id, Math.max(...ko(id).replace(/\(.*?\)/g, '').split(',').map(k => { const s = askStem(k); return !s ? 0 : s === q ? 3 : s.startsWith(q) || q.startsWith(s) && s.length > 1 ? 2 : s.includes(q) && q.length > 1 ? 1 : 0; }))]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 8).map(x => x[0]);
+}
+function askFind(t) { t = t.trim().slice(0, 14); if (!t) { toast('찾고 싶은 말을 우리말로 적어 봐요!'); document.getElementById('asT').focus(); return; } ASQ = { t, id: '', l: askLook(t) }; SFX.tap(); render(); speak(ASQ.l.length ? '어떤 말을 쓸까요?' : '아직 이 앱에 없는 말이에요.', true); }
+function vAsk() {
+  const chip = id => `<button data-act="as-pick" data-id="${esc(id)}">${KO[id] ? pic(id) : ''}<span><b class="en">${esc(id)}</b><small>${esc(ko(id))}</small></span></button>`, none = ASQ.t && !ASQ.l.length;
+  return `${header()}<div class="scroll en0"><div class="e g">${eTop('읽고 쓰기', 'tab', '영어로 어떻게 써요?', `<small class="tr">찾아본 말 ${P.ask.length}개</small>`, 'data-v="words"')}<div class="pan asf"><b class="ask2">영어로 쓰고 싶은 말을 우리말로 적어 봐요!</b><div><input id="asT" class="tin" maxlength="14" autocomplete="off" value="${esc(ASQ.t)}" placeholder="예: 고양이" aria-label="우리말"><button class="next" data-act="as-go">찾기</button></div></div>
+    ${ASQ.l.length ? `<b class="ask2">쓰고 싶은 말을 골라요</b><div class="asl">${ASQ.l.map(chip).join('')}</div>` : none ? '<p class="asn">아직 이 앱에 없는 말이에요. 다른 말로 찾아봐요! 단계가 늘면 단어도 늘어나요.</p>' : ''}
+    ${P.ask.length ? `<b class="ask2">내가 찾아본 말</b><div class="asl">${P.ask.map(chip).join('')}</div>` : ''}</div></div>${tabs()}`;
+}
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id === 'asT' && !e.isComposing) askFind(e.target.value); });
 /* --- 단어장 --- */
 let themeAt = -1; // -1은 모두
 const wlv = () => Math.min(2, P.wlv || 0); // 보고 있는 급
 const themeIds = () => themeAt < 0 ? WALL[wlv()] : WLV[wlv()][themeAt][1];
 function vWords() {
   const ids = themeIds(), W = WALL[wlv()];
-  return `${header()}<div class="scroll en0"><div class="e w"><div class="tp"><div class="lvs" role="group" aria-label="급 고르기">${[1, 2, 3].map((n, i) => `<button class="${i === wlv() ? 'on' : ''}" data-act="wlv" data-i="${i}" aria-pressed="${i === wlv()}">${n}급</button>`).join('')}</div><small>${learned(W)} / ${W.length}개 익혔어요</small><button class="wh exb" data-act="exam" aria-label="${wlv() + 1}급 시험"><span class="xl">${wlv() + 1}급&nbsp;</span>시험</button>${passed(wlv()) ? `<button class="wh crt" data-act="cert" data-i="${wlv()}">합격증</button>` : ''}<button class="go wplay" data-act="wplay">${PLAYI} 단어 놀이</button></div>
+  return `${header()}<div class="scroll en0"><div class="e w">${eTop('읽고 쓰기', 'tab', '단어장', `<small class="tr">${learned(W)} / ${W.length}개 익혔어요</small>`, 'data-v="words"')}<div class="tp"><div class="lvs" role="group" aria-label="급 고르기">${[1, 2, 3].map((n, i) => `<button class="${i === wlv() ? 'on' : ''}" data-act="wlv" data-i="${i}" aria-pressed="${i === wlv()}">${n}급</button>`).join('')}</div><button class="wh exb" data-act="exam" aria-label="${wlv() + 1}급 시험"><span class="xl">${wlv() + 1}급&nbsp;</span>시험</button>${passed(wlv()) ? `<button class="wh crt" data-act="cert" data-i="${wlv()}">합격증</button>` : ''}<button class="go wplay" data-act="wplay">${PLAYI} 단어 놀이</button></div>
     <div class="thm" role="group" aria-label="주제">${['모두', ...WLV[wlv()].map(t => t[0])].map((t, i) => `<button class="${i - 1 === themeAt ? 'on' : ''}" data-act="theme" data-i="${i - 1}" aria-pressed="${i - 1 === themeAt}">${t}</button>`).join('')}</div>
     <div class="ewg">${ids.map(w => `<button data-act="card" data-id="${w}">${pic(w).replace('<img', '<img loading="lazy"')}<b class="en${w.length > 7 ? ' lg' : ''}">${w}</b><small>${KO[w]}</small>${s3(lvl(w))}</button>`).join('')}</div></div></div>${tabs()}`;
 }
@@ -1160,7 +1221,7 @@ function wDraw() {
   const { c, W, H, dpr, z, base } = WR; c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
   // 영어 공책 네 줄: 큰 글자 위, 작은 글자 위, 글자가 서는 줄, 꼬리 아래
   [[.72, '#B9D7DD'], [.5, '#D9E8EB'], [0, '#E58E86'], [-.22, '#B9D7DD']].forEach(([k, s]) => { c.strokeStyle = s; c.lineWidth = k ? 1.5 : 2.5; c.beginPath(); c.moveTo(0, base - z * k); c.lineTo(W, base - z * k); c.stroke(); });
-  c.font = WR.font; c.textAlign = 'center'; c.fillStyle = '#CFDDE0'; c.fillText(WR.q.word, W / 2, base);
+  if (WR.q.g !== 'note') { c.font = WR.font; c.textAlign = 'center'; c.fillStyle = '#CFDDE0'; c.fillText(WR.q.word, W / 2, base); }
   if (WR.bad) { c.fillStyle = '#F5B700'; WR.bad.forEach(([x, y]) => c.fillRect(x - 2, y - 2, 4, 4)); }
   c.strokeStyle = '#0B7285'; wLines(c, WR.r * 1.5);
 }
@@ -1207,11 +1268,11 @@ function wave(id, b, color) {
 }
 const shake = el => { el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); };
 const GACT = {
-  ex: d => sayId(d.id), 'mem-go': () => startRound(0, 'mem'),
+  ex: d => sayId(d.id), 'mem-go': () => startRound(0, 'mem'), 'mem-no': () => toast('오늘 다시 만날 것이 없어요. 익힌 것은 1일, 3일, 7일 뒤에 다시 나와요!'),
   play: d => { if (d.off) { toast('틀린 문제가 없어요. 놀이를 하다 틀리면 여기에 모여요!'); return; } startRound(d.k === 're' ? 0 : P.st, d.k); },
   stage: d => { P.st = +d.n; saveP(); go('stage'); },
   learn: () => openCard(STAGES[P.st].ids, STAGES[P.st].ids[0]),
-  card: d => openCard(view === 'words' ? themeIds() : P.st === 1 ? [...STAGES[1].ids].sort() : STAGES[P.st].ids, d.id),
+  card: d => openCard(view === 'wbook' ? themeIds() : P.st === 1 ? [...STAGES[1].ids].sort() : STAGES[P.st].ids, d.id),
   wlv: d => { P.wlv = +d.i; themeAt = -1; saveP(); SFX.tap(); render(); },
   theme: d => { themeAt = +d.i; SFX.tap(); render(); },
   go: d => go(d.v),
@@ -1227,7 +1288,7 @@ const GACT = {
   'ln-word': (d, el) => { lineRun++; lineMark(-1); el?.classList.add('hi'); playEn(wordURL(d.w)).then(() => el?.classList.remove('hi')); },
   'sw-hear': () => playLine(SWP.id), 'sw-word': d => swSet(+d.i), 'sw-end': () => endSwap(),
   wplay: () => startRound(0, 'mix', themeAt < 0 ? null : themeAt),
-  'g-out': () => { const r = GR; if (r?.k === 'exam' && r.i) { confirmBox({ title: '시험을 그만할까요?', text: '지금까지 푼 것은 점수로 남지 않아요.', yes: '그만하기', no: '이어서 풀기' }, () => go('words')); return; } go(r?.st ? 'stage' : r?.k === 're' ? 'pick' : 'words'); },
+  'g-out': () => { const r = GR; if (r?.k === 'exam' && r.i) { confirmBox({ title: '시험을 그만할까요?', text: '지금까지 푼 것은 점수로 남지 않아요.', yes: '그만하기', no: '이어서 풀기' }, () => go('wbook')); return; } go(r ? backOf(r)[0] : 'pick'); },
   'g-hear': () => { const q = qNow(); sayId(q.id); },
   'g-slow': () => blend(qNow().id),
   seg: d => { if (d.p) playEn(pUrl(d.p)); else { toast('이 글자는 소리가 나지 않아요'); } },
@@ -1253,6 +1314,10 @@ const GACT = {
     const r = wGrade(); if (r.cover >= .8 && r.off <= .3) { WR.bad = null; qWin(q); return; }
     qMiss(q); WR.bad = r.cover < .8 ? r.bad : null; if (r.off > .3) WR.lines = []; wDraw(); m.textContent = r.off > .3 ? '글자 밖으로 많이 나갔어요. 천천히 다시 써 봐요' : '노란 곳이 비었어요. 이어서 써 봐요';
   },
+  'n-show': () => { const q = qNow(); if (!WR.lines.length) { document.getElementById('wmsg').textContent = '잘 듣고 먼저 써 봐요'; return; } q.shot = WR.cv.toDataURL(); q.show = true; stopEn(); drawG(); app.querySelector('.scroll').scrollTop = 0; }, // 쓴 글씨는 맞춰 볼 때만 쓰고 저장하지 않아요
+  'n-ok': () => { qDone(qNow()); SFX.ok(); nextQ(); }, 'n-re': () => { const q = qNow(); q.miss = 1; qDone(q); SFX.tap(); nextQ(); },
+  note: () => startRound(Math.max(2, P.st), 'note'), wrong: () => startRound(0, 'wn'), 'wn-del': d => { P.wn = P.wn.filter(x => x.t !== d.id); saveP(); render(); },
+  'as-go': () => askFind(document.getElementById('asT').value), 'as-pick': d => { ASQ.id = d.id; startRound(0, 'ask'); },
   's-rec': () => sayRec(), 's-mine': () => playMine(),
   'snd-ok': d => { const l = G.odd = G.odd || [], i = l.indexOf(d.id); if (i < 0) l.push(d.id); else l.splice(i, 1); store.set('global', G); const y = app.querySelector('.scroll').scrollTop; render(); app.querySelector('.scroll').scrollTop = y; },
   'snd-hear': d => sayId(d.id),
@@ -1330,10 +1395,14 @@ const BADGES = [...badgeSet('all', '', [
   ['2급 주제', '#4F8FCB', THEMES2.map(([t, l], i) => ['w2t' + i, `2급 ${t}`, t.slice(0, 2), `2급 ${t} 단어 ${l.length}개를 모두 익히기`, P => learned(l, P), l.length])],
   ['3급 익힌 단어', '#7A6BC9', [10, 30, 50, 100].map(n => ['w3l' + n, `3급 ${n}개`, String(n), `3급 단어 ${n}개 익히기 (두 번 맞히기)`, P => learned(W3, P), n])],
   ['3급 주제', '#4C9F8B', THEMES3.map(([t, l], i) => ['w3t' + i, `3급 ${t}`, t.slice(0, 2), `3급 ${t} 단어 ${l.length}개를 모두 익히기`, P => learned(l, P), l.length])],
-]), ...badgeSet('b', '책·문장', [
+]), ...badgeSet('b', '읽고 쓰기', [
   ['읽은 책', '#8A5CC2', [...[1, 3, 6, 12, 16].map(n => ['bk' + n, `책 ${n}권`, n + '권', `이야기책 ${n}권 읽기`, P => readBooks(P), n]), ...[10, 30].map(n => ['bkr' + n, `${n}번 읽기`, n + '번', `이야기책을 모두 ${n}번 읽기`, P => P.cnt.bk || 0, n])]],
   ['이야기책', '#3FA7D6', BOOKS.map((b, i) => ['bo' + i, b[1], KO[b[2]].slice(0, 2), `${b[0]} 끝까지 읽기`, P => P.bk[i] || 0, 1])],
   ['문장 바꾸기', '#2FB5A3', [...[4, 8].map(n => ['sw' + n, `문장 ${n}개`, n + '개', `문장 틀 ${n}개를 해 보기`, P => doneSwaps(P), n]), ...SWAPS.map((x, i) => ['so' + i, x[0], String(i + 1), `${x[0]} 단어 6개를 모두 바꿔 말하기`, P => P.sw[i] || 0, 1])]],
+  ['듣고 쓰기', '#0B7285', [10, 30, 100, 300].map(n => ['nt' + n, `단어 ${n}개`, String(n), `듣고 쓰기로 단어 ${n}개 쓰기`, P => P.cnt.note, n])],
+  ['틀린 것 졸업', '#C7473F', [1, 10, 30].map(n => ['wg' + n, n === 1 ? '첫 졸업' : `졸업 ${n}개`, n + '개', `틀린 단어 ${n}개를 세 번씩 맞게 쓰기`, P => P.cnt.wnD, n])],
+  ['영어로 어떻게 써요?', '#B9770E', [1, 10, 30].map(n => ['as' + n, n === 1 ? '첫 물음' : `찾은 말 ${n}번`, n + '번', `우리말로 찾아 영어로 ${n}번 쓰기`, P => P.cnt.ask, n])],
+  ['다시 만나기', '#4A6FD6', [10, 50, 150].map(n => ['mm' + n, `오래 기억 ${n}개`, n + '개', `1일, 3일, 7일 뒤에도 맞힌 것 ${n}개`, P => P.cnt.memD, n])],
 ])];
 const gameIcon = k => `<svg viewBox="0 0 60 48" aria-hidden="true"><rect x="3" y="4" width="54" height="40" rx="11" fill="#E1F1F4"/>${k === 'b' ? '<path d="M17 8h24a4 4 0 0 1 4 4v28H20a5 5 0 0 1-5-5V10a2 2 0 0 1 2-2zM15 35a5 5 0 0 1 5-5h25M24 16h13M24 22h9" fill="#fff" stroke="#0B7285" stroke-width="3" stroke-linejoin="round"/>' : k === 'w' ? '<path d="M12 13q10-4 18 2 8-6 18-2v23q-10-4-18 2-8-6-18-2zM30 15v23" fill="#fff" stroke="#0B7285" stroke-width="3" stroke-linejoin="round"/>' : `<text x="30" y="33" text-anchor="middle" font-family="Andika" font-weight="700" font-size="${[0, 22, 24, 26, 18, 24, 15][+k[1]]}" fill="#0B7285">${STAGES[+k[1]].ex.replace(/ /g, k === 's1' ? '' : ' ')}</text>`}</svg>`;
 const badgeCount = () => BADGES.filter(b => P.badges[b.id]).length;
@@ -1379,12 +1448,12 @@ function showBadge(id) {
 }
 // 도장판: 공통과 놀이별 배지 카드. 누르면 그 배지들만 모은 화면(vBadges)
 const setGot = k => { const l = BADGES.filter(b => b.set === k); return [l.filter(b => P.badges[b.id]).length, l.length]; };
-const setName = k => k === 'all' ? '공통' : k === 'w' ? '단어장' : k === 'b' ? '책·문장' : `${k[1]}단계 ${STAGES[+k[1]].name}`;
+const setName = k => k === 'all' ? '공통' : k === 'w' ? '단어장' : k === 'b' ? '읽고 쓰기' : `${k[1]}단계 ${STAGES[+k[1]].name}`;
 function badgeList() {
   const n = badgeCount(), near = BADGES.filter(b => !P.badges[b.id]).map(b => [b, b.meter(P)]).filter(([, m]) => m && m[0] > 0).sort(([, x], [, y]) => y[0] / y[1] - x[0] / x[1]).slice(0, 3);
   return `<div class="cardx badge-list" id="all-badges">
     ${near.length ? `<div class="almost"><b>곧 받을 수 있어요</b>${near.map(([b, m]) => `<button data-act="badge-info" data-id="${b.id}"><span>${esc(b.name)}</span><em>${m.join(' / ')}</em></button>`).join('')}</div>` : ''}
-    <div class="bgrp" role="group" aria-label="배지 종류">${['전체', '공통', '단계', '단어장', '책·문장'].map((n, i) => `<button class="${badgeGrp === i ? 'on' : ''}" data-act="badge-grp" data-i="${i}" aria-pressed="${badgeGrp === i}">${n}</button>`).join('')}</div>
+    <div class="bgrp" role="group" aria-label="배지 종류">${['전체', '공통', '단계', '단어장', '읽고 쓰기'].map((n, i) => `<button class="${badgeGrp === i ? 'on' : ''}" data-act="badge-grp" data-i="${i}" aria-pressed="${badgeGrp === i}">${n}</button>`).join('')}</div>
     <div class="bsets${[1, 3, 4].includes(badgeGrp) ? ' one' : ''}">${[BSETS, ['all'], BSETS.filter(k => k[0] === 's'), ['w'], ['b']][badgeGrp].map(k => { const [a, z] = setGot(k); return `<button data-act="badge-set" data-k="${k}" aria-label="${setName(k)} 배지, ${z}개 가운데 ${a}개">${BADGES.some(b => b.set === k && P.album.unread.includes(b.id)) ? '<em class="new-tag">NEW</em>' : ''}<span class="pic">${k === 'all' ? STAR(40) : gameIcon(k)}</span><b>${setName(k)}</b><small>${a} / ${z}</small><span class="bar8"><i style="width:${a * 100 / z}%"></i></span></button>`; }).join('')}</div></div>${badgeDialog}`;
 }
 let badgeOf = 'all', badgeGrp = 0; // badgeGrp: 0 전체, 1 공통, 2 단계, 3 단어장, 4 책·문장
@@ -1438,7 +1507,7 @@ function render() {
   if (view === 'book' ? !BKV : view === 'swap' && !SWP) view = 'pick';
   if (view !== 'game') GR = null; // 다른 화면으로 가면 하던 판은 끝나요
   else if (!GR) view = 'pick';
-  const V = { who: vWho, pedit: vEdit, pick: vPick, stage: vStage, shelf: vShelf, book: vBook, swaps: vSwaps, swap: vSwap, game: vGame, words: vWords, stamps: vStamps, badges: vBadges, parent: vParent, reward: vReward }[view] || vPick;
+  const V = { who: vWho, pedit: vEdit, pick: vPick, stage: vStage, shelf: vShelf, book: vBook, swaps: vSwaps, swap: vSwap, game: vGame, words: vHub, wbook: vWords, wn: vWrong, ask: vAsk, stamps: vStamps, badges: vBadges, parent: vParent, reward: vReward }[view] || vPick;
   const key = view + ptab + bookTab, old = app.querySelector('.scroll'), y = old && render.key === key ? old.scrollTop : 0; render.key = key; // 같은 화면을 다시 그리면 보던 자리 그대로
   app.className = 'v-' + view; document.body.classList.toggle('less', !!G.lessMotion);
   app.innerHTML = V();
@@ -1475,20 +1544,20 @@ function showReward(r) {
 const callName = n => { const c = n.charCodeAt(n.length - 1) - 0xAC00; return n ? esc(n) + (c >= 0 && c <= 11171 ? (c % 28 ? '아' : '야') : '') + ', ' : ''; };
 function vReward() {
   const r = lastReward, g = r.g, rate = P.rate, solo = !r.miss, gname = g.st ? `<b>${g.st}단계</b> ${gName(g.k, g.st)}` : atHome(g.k) ? GNAME[g.k] : g.k === 'book' ? `이야기책 <b class="en">${esc(BOOKS[g.n][0])}</b>` : g.k === 'exam' ? `<b>${g.lv + 1}급</b> 시험` : GNAME[g.k === 'swap' ? 'swap' : ''] || '단어 놀이';
-  const what = `${gname} · ${g.k === 'exam' ? `${EXAM}문제 가운데 ${g.ok}개를 맞혔어.` : r.say2 ? '소리 내어 말했어.' : solo ? '하나도 안 틀렸어.' : `다시 고르기 ${r.miss}번`}`;
+  const pen = ['note', 'wn', 'ask'].includes(g.k), what = `${gname} · ${g.k === 'exam' ? `${EXAM}문제 가운데 ${g.ok}개를 맞혔어.` : r.say2 ? '소리 내어 말했어.' : pen ? `${g.qs.length}개를 썼어.` : solo ? '하나도 안 틀렸어.' : `다시 고르기 ${r.miss}번`}`;
   const up = g.st && stStars(g.st) > r.before, wrong = g.qs.filter(q => q.miss);
-  const notes = [r.why, up && `${g.st}단계 별이 ${stStars(g.st)}개가 됐어요!`, wrong.length && '틀린 문제는 다시 풀기에 모아 뒀어요', !r.say2 && g.k !== 'exam' && r.give && r.earned < 3 && '한 번도 안 틀리면 별 3개를 받아요'].filter(Boolean);
+  const notes = [r.why, up && `${g.st}단계 별이 ${stStars(g.st)}개가 됐어요!`, wrong.length && (pen ? '틀린 단어는 내일 다시 써 봐요. ‘틀린 것 다시 쓰기’에 모아 뒀어요' : '틀린 문제는 다시 풀기에 모아 뒀어요'), !r.say2 && !pen && g.k !== 'exam' && r.give && r.earned < 3 && '한 번도 안 틀리면 별 3개를 받아요'].filter(Boolean);
   if (g.k === 'exam') notes.unshift(g.ok >= PASS ? '합격이에요! 합격증은 단어장에서 언제든 볼 수 있어요' : `${PASS}개를 맞히면 합격이에요. 다시 해 봐요!`);
   if (!notes.length) notes.push(TALK[cur().animal][1]);
   const got = [...r.newFriends.map(f => `<div class="gotf"><div class="stamp big${f.gold ? ' gold' : ''}">${friendSVG(f.t, 76, f.r, f.gold)}</div><span>${f.gold ? '반짝 도장! ' : ''}새 글자 친구 <b>${esc(friendName(f.t, f.r))}</b>${josa(PIECE[f.t].name, '을')} 만났어요!<small>${f.done ? `글자 친구 ${PIECES.length}명을 다 모았어요! 다음은 ${esc(roundName(f.r + 1).trim())} 친구들이에요` : ''}</small></span></div>`),
     r.tierUp && `<p>새 칭호 <b>${r.tierUp}</b></p>`, r.friend && `<p>새 캐릭터 <b>${r.friend}</b></p>`].filter(Boolean);
-  const stB = '<button data-act="tab" data-v="stamps">도장판 보기</button>', bk = `<button class="rpBack" data-back data-act="r-out">‹ ${g.st ? '놀이 고르기로' : atHome(g.k) ? '영어 놀이로' : g.k === 'book' ? '책장으로' : g.k === 'swap' ? '문장 고르기로' : '단어장으로'} 돌아가기</button>`;
+  const stB = '<button data-act="tab" data-v="stamps">도장판 보기</button>', bk = `<button class="rpBack" data-back data-act="r-out">‹ ${backOf(g)[1]}${josa(backOf(g)[1], '으로')} 돌아가기</button>`;
   return `${header()}<div class="scroll"><div class="resultPlus"><button class="spk saybtn" data-act="result-say" aria-label="다시 듣기">${SPK}</button>
-    <div class="rpHero">${myAvatar(150)}<div class="rpSpeech"><h2>${callName(cur().name)}${g.k === 'exam' && g.ok >= PASS ? '합격했어!' : solo && !r.say2 ? '모두 맞혔어!' : '끝까지 해냈어!'}</h2><p>${what}</p><div class="rpScore">${r.give ? `${range(3, i => STAR(28, i < r.give ? '#F5B700' : '#E8DCCB')).join('')}<b>별 ${r.give}개</b><span>한 판 완료!</span>` : '<b>오늘 별은 벌써 받았어!</b>'}</div></div></div>
+    <div class="rpHero">${myAvatar(150)}<div class="rpSpeech"><h2>${callName(cur().name)}${g.k === 'exam' && g.ok >= PASS ? '합격했어!' : solo && !r.say2 && !pen ? '모두 맞혔어!' : '끝까지 해냈어!'}</h2><p>${what}</p><div class="rpScore">${r.give ? `${range(3, i => STAR(28, i < r.give ? '#F5B700' : '#E8DCCB')).join('')}<b>별 ${r.give}개</b><span>한 판 완료!</span>` : '<b>오늘 별은 벌써 받았어!</b>'}</div></div></div>
     <div class="rpCoach">${g.k === 'exam' && g.ok >= PASS ? `<button class="go cbtn" data-act="cert" data-i="${g.lv}">합격증 보기</button>` : ''}<div class="rpW">${(g.k === 'exam' ? wrong : g.qs).map(q => `<button class="en${isS(q.id) || isB(q.id) ? ' st' : ''}${q.miss ? ' no' : ''}" data-act="r-hear" data-id="${esc(q.id)}">${picOf(q.id) ? pic(picOf(q.id)) : ''}${esc(txt(q.id))}</button>`).join('')}</div><div><b>${notes[0]}</b>${notes.slice(1).map(t => `<small>${t}</small>`).join('')}</div></div>
     <div class="nzwl"><b>다음 도장까지 ⭐ ${P.wallet} / ${rate}</b><span aria-hidden="true">${range(rate, i => `<i class="${i < P.wallet ? '' : 'no'}">${STAR(24)}</i>`).join('')}</span></div>
     ${got.length ? `<details class="nzgf" open><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 13l-2 9 4-2 3 3 3-3 4 2-2-9z" fill="#d98a1f"/><circle cx="12" cy="9" r="8" fill="#ffcd45"/><circle cx="12" cy="9" r="5.2" fill="#fff3c4"/></svg><span>${r.newFriends.length ? '새 도장을 받았어요' : '선물을 받았어요'}</span><b>보기 ›</b></summary>${got.join('')}</details>` : ''}${resultBadges(r.newBadges)}
-    <div class="rpActions">${g.k === 're' && !P.retry.length || g.k === 'mem' && !memDue().length ? stB + bk : `${bk}${stB}<button data-act="again">${g.k === 'book' ? '다시 읽기' : g.k === 'exam' ? '시험 다시 보기' : '한 판 더'}</button>`}</div></div></div>${tabs()}`;
+    <div class="rpActions">${g.k === 're' && !P.retry.length || g.k === 'mem' && !memDue().length || g.k === 'wn' && !wnDue().length || g.k === 'ask' ? stB + bk : `${bk}${stB}<button data-act="again">${g.k === 'book' ? '다시 읽기' : g.k === 'exam' ? '시험 다시 보기' : '한 판 더'}</button>`}</div></div></div>${tabs()}`;
 }
 
 /* --- 사람 --- */
@@ -1537,7 +1606,7 @@ function saveEdit() {
 /* ========== 놀자 시리즈 공통 틀 (음악이랑 놀자 기준): 머리줄, 아래 탭, 도감, 옷장, 부모님, 창 ========== */
 const NAV_ART = {
   pick: 'M4 5h16v11H11l-4.500 4v-4H4zM8.500 10.500h.01M12 10.500h.01M15.500 10.500h.01',
-  words: 'M5 4h12.500q1.500 0 1.500 1.500V20H6.500Q5 20 5 18.500zM5 18.500Q5 17 6.500 17H19M9 8h6', stamps: 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
+  words: 'M4 20l4-1L19.500 7.500l-3-3L5 16zM14 6.500l3 3M12 20h8', stamps: 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
   parent: 'M8 10V7a4 4 0 0 1 8 0v3M6 10h12q2 0 2 2v7q0 2-2 2H6q-2 0-2-2v-7q0-2 2-2zm6 4v3', off: 'M12 2v9M6 5a9 9 0 1 0 12 0',
 };
 const SEAL = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#C62828" stroke-width="3"/><circle cx="12" cy="12" r="4.500" fill="#C62828"/></svg>';
@@ -1575,9 +1644,9 @@ function growTitle() {
 }
 function fitHeader() { growTitle(); }
 function tabs() {
-  const gw = r => r && !r.st && !['re', 'mem', 'book', 'swap'].includes(r.k), now = view === 'badges' ? 'stamps' : ['stage', 'shelf', 'book', 'swaps', 'swap'].includes(view) ? 'pick' : view === 'game' || view === 'reward' ? (gw(view === 'game' ? GR : lastReward.g) ? 'words' : 'pick') : view;
-  const dot = { stamps: P.album.unread.length > 0 };
-  return `<nav class="stab" aria-label="메뉴">${[['pick', '영어 놀이'], ['words', '단어장'], ['stamps', '도감'], ['parent', '부모님'], ['off', '끄기']].map(([k, n]) =>
+  const now = view === 'badges' ? 'stamps' : view === 'stage' ? 'pick' : ['wbook', 'wn', 'ask', 'shelf', 'book', 'swaps', 'swap'].includes(view) ? 'words' : view === 'game' || view === 'reward' ? (['pick', 'stage'].includes(backOf(view === 'game' ? GR : lastReward.g)[0]) ? 'pick' : 'words') : view;
+  const dot = { words: wnDue().length > 0, stamps: P.album.unread.length > 0 };
+  return `<nav class="stab" aria-label="메뉴">${[['pick', '영어 놀이'], ['words', '읽고 쓰기'], ['stamps', '도감'], ['parent', '부모님'], ['off', '끄기']].map(([k, n]) =>
     `<button class="${k === 'off' ? 'off' : now === k ? 'on' : ''}" data-act="${k === 'off' ? 'off-ask' : 'tab'}" data-v="${k}" ${now === k ? 'aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="${NAV_ART[k]}"/></svg>${n}${dot[k] && now !== k ? '<i class="dot"></i>' : ''}</button>`).join('')}</nav>`;
 }
 // 실제 화면 크기에 맞춘 단위. 화면을 키운 만큼(z) 나눠서, 음악 앱과 같은 크기로 보이게 함
@@ -1917,8 +1986,8 @@ app.addEventListener('click', e => {
     'badge-grp': () => { badgeGrp = +d.i; SFX.tap(); render(); },
     'badge-set': () => { badgeOf = d.k; go('badges'); },
     'r-hear': () => sayId(d.id),
-    again: () => { const g = lastReward.g; if (g.k === 're' && !P.retry.length || g.k === 'mem' && !memDue().length) go('pick'); else if (g.k === 'book') openBook(g.n); else if (g.k === 'swap') openSwap(g.n); else startRound(g.st, g.k, g.theme); },
-    'r-out': () => { const g = lastReward.g; go(g.st ? 'stage' : atHome(g.k) ? 'pick' : g.k === 'book' ? 'shelf' : g.k === 'swap' ? 'swaps' : 'words'); },
+    again: () => { const g = lastReward.g; if (g.k === 're' && !P.retry.length || g.k === 'mem' && !memDue().length) go('pick'); else if (g.k === 'wn' && !wnDue().length) go('wn'); else if (g.k === 'book') openBook(g.n); else if (g.k === 'swap') openSwap(g.n); else startRound(g.st, g.k, g.theme); },
+    'r-out': () => { const g = lastReward.g; go(backOf(g)[0]); },
     'result-say': () => speak(lastReward.say, true),
     who: () => go('who'),
     pick: () => { R.current = d.id; saveR(); P = loadP(d.id); go('pick'); setTimeout(() => speak(`안녕, ${cur().name}!`), 150); },
