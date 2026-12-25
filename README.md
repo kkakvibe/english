@@ -46,4 +46,6 @@
 | 11단계 이야기 | African Storybook(africanstorybook.org)의 글을 쉬운 말로 고쳐 씀. Little Dog(Val Morris), The Race(Mozambican folktale), The Moon and the Cap(Noni), Tom the banana seller(Humphreys Odunga), The Clever Little Bird(South African Folktale; Liz Ralfe, Suzanne Singh), The Dancing Goat(folktale), The Monkey and the Crocodile(Mozambican folktale), Rabbit Goes to a Party(Mozambican folktale) | CC BY 4.0 |
 | 11단계 정보글 | 새로 쓴 글. 과학이랑 놀자에서 확인한 내용과 NASA(달의 공기와 날씨), 호주 남극 프로그램(황제펭귄)을 바탕으로 함 | |
 | 11단계 사진 | 토성 NASA/JPL/Space Science Institute, 우주인 NASA, 화산 Cyrus Read(USGS), 문어 Albert Kok(모두 공개 자료), 달 Gregory H. Revera(CC BY-SA 3.0), 펭귄 Ian Duffy(CC BY 2.0), 비 Tomasz Sienicki(CC BY 3.0) | 사진마다 다름 |
-| 단어 그림 초안 | Noto Emoji, © Google | OFL 1.1 |
+| 단어 그림 초안 | Noto Emoji, © Google | Apache 2.0 |
+
+사용 조건 글은 `licenses/`에 있고, 앱에서는 **부모님 → 설정 → 앱 정보 → 출처와 사용 조건**에서 볼 수 있어요.
