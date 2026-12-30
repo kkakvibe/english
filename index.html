@@ -666,6 +666,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 /*<wyc*/
 /*fx>*/header .ori:not(#x#y#z){overflow:visible!important}header .ori:not(#x#y#z)::before{content:"";position:absolute;inset:-4px -5px;z-index:0}header .ori:not(#x#y#z){position:relative!important}html body header .avtag.avtag{font-size:max(12px,calc(12*var(--px,1px)))}.how li,.how dt,.how dd{font-size:max(14px,.95em)}/*<fx*/
 /*fy>*/#app{word-break:keep-all;overflow-wrap:break-word}#toast,.toast,.ctoast{word-break:keep-all;overflow-wrap:break-word}/*<fy*/
+/*fz>*/@media(min-width:600px) and (min-height:600px){#app .v-stage .pl small,#app.v-stage .pl small,#app.v-stage .learn small{font-size:calc(18*var(--px))}#app.v-stage .chips button{font-size:calc(24*var(--px));min-height:calc(50*var(--px))}}/*<fz*/
 </style>
 </head>
 <body>
@@ -673,7 +674,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.30.17.18';
+const VERSION = 'v26.12.30.18.15';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -1205,7 +1206,7 @@ function gBody9(q, right, ask, tip) {
 function gBody(q) {
   const tip = t => `<small>${t}</small>`, ask = `<b class="ask2">${askText(q)}</b>`, w = picOf(q.id);
   const ex = GR.k === 'exam', after = q.done && !ex ? `<div class="aft${isQ(q.id) ? ' qa' : ''}">${w && !isQ(q.id) ? pic(w) : ''}<div>${`<b class="en">${isL(q.id) ? `${txt(q.id)} · ${esc(LW[txt(q.id)])}` : isQ(q.id) ? esc(qaOf(q.id)[2]) : wordHTML(q.id)}</b>`}<span>${esc(ko(q.id))}</span></div>${LIS('듣기', 'g-hear')}</div>${!w && SIGHT[q.id] ? exHTML(q.id) : ''}` : '';
-  const left = (h) => `<div class="pan">${h}${after}</div>`, opts = `<div class="op n${q.opts?.length}${q.opts && isT(q.opts[0]) ? ' sn' : q.g === 'find' && q.opts.some(x => txt(x).length > 6) ? ' sn lw' : q.g === 'fill' ? ' fl' : ''}">${(q.opts || []).map((_, i) => optHTML(q, i)).join('')}</div>`;
+  const left = (h) => `<div class="pan">${h}${after}</div>`, opts = `<div class="op n${q.opts?.length}${q.opts && isT(q.opts[0]) ? ' sn' : q.g === 'find' && q.opts.some(x => txt(x).length > 6) ? ' sn lw' : q.g === 'fill' ? ' fl' : ''}">${(q.opts || []).map((_, i) => optHTML(q, i).replace(/^<button (?!.*aria-label)(?=[^>]*>\s*<img)/, `<button aria-label="${i + 1}번 그림" `)).join('')}</div>`;
   const right = h => `<div class="rgt">${h}${q.done && !ex ? nextBtn(q) : ''}</div>`;
   if (q.g === 'find' || q.g === 'hear') return left(`<button class="sp" data-act="g-hear" aria-label="다시 듣기">${ico(G_ICON.find)}</button>${ask}${q.done ? '' : tip('스피커를 누르면 다시 들려줘요')}`) + right(opts);
   if (q.g === 'pick') return left(`${ask}${isL(q.id) ? `<b class="en ltr">${txt(q.id).toUpperCase()}${txt(q.id)}</b>` : ex ? `<b class="en wd ${q.id.length > 6 ? 'sm' : ''}">${q.id}</b>` : readHTML(q.id)}${q.done || ex ? '' : isL(q.id) ? LIS('글자 소리', 'g-hear') : segs(q.id) ? tip('글자를 누르면 한 소리씩 들려줘요') : ''}`) + right(opts + (q.snd && !q.done ? `<button class="next" data-act="g-sel" ${q.sel < 0 ? 'disabled' : ''}>이 소리로 할래요</button>` : ''));
